@@ -2,7 +2,7 @@
 -----
 This mod allows to create biomes blacklists and whitelists for every plant (and for any of its subtype).
 
-Due to settings plants will grow in such biomes or will not. Create your world flora rules with simple 
+Such settings can be applied individually for every plant. Due to settings plants will grow in such biomes or will not. Create your world flora rules with simple 
 chat configuration commands. This is for both server and client.
 
 _Supported MC versions: 1.12.2._
