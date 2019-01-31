@@ -1,0 +1,33 @@
+![](https://github.com/AustereTony-MCMods/Plant-Biomes/blob/info/images/logo.png)
+-----
+This mod allows to create biomes blacklists and whitelists for every plant (and for any of its subtype).
+
+Due to settings plants will grow in such biomes or will not. Create your world flora rules with simple 
+chat configuration commands. This is for both server and client.
+
+_Supported MC versions: 1.12.2._
+
+Features
+-----
+* Create biomes blacklists for any plant subtype. Plants will not grow in these biomes.
+* Create biomes whitelists for any plant subtype. Plants will only grow in these biomes.
+* Disable growth globally for all biomes.
+
+Settings can be applied for crops, saplings, grass spreading, vines and cocoa beans. 
+Also it affects flowers and tall grass growth with bonemeal. Bonemeal usage can be used 
+to reveal denied biome, gray particles will appear over plant.
+
+Technical information
+-----
+This mod based on coremod and will apply bytecode transformations (using ASM lib) to some vanilla classes and
+supported mods classes. It will not cause any damage to worlds and world data or change behavior not provided by
+mod features.
+
+All logic running only at server side. All settings saved and used on server side. Configuration and 
+settings files will be created on first world load in game configs directory only for server or if 
+singleplayer world was loaded. At client mod will only modify RenderGlobal.class to provide different
+bonemeal particles spawn for plants in denied biomes. Mod data saved in standalone files.
+
+Update messages will appear only on entering singleplayer world or server if player is operator.
+
+Mod also supports configuration and settings loading from mod jar file. Look for guide at **User Guide**. 
