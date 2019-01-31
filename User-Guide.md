@@ -97,9 +97,15 @@ For some plants it may be usefull to apply settings for each subtype (crops, vin
 Check settings
 -----
 All current settings can be dispalayed with "/pb settings". 
+
 First line will tell you is that settings will affect plants or not.You can check it with "/pb status". You can disable settings with "/pb disable" and enable it with "/pb enable". Settings status saved other game sessions. May be it will be helpfull for debug.
-After you will see plant registry name and metadata (subtype) and sometimes its localized name. Usually subtypes hasn't localized names and it will be dispalyed as "Undefined". Under located list of biomes registry names. Color will tell what it is: red - blacklist, dark green - whitelist. If plant growth disabled globally you will see "disabled global".
+
+After you will see plant registry name and metadata (subtype) and sometimes its localized name. Usually subtypes hasn't localized names and it will be dispalyed as "Undefined". 
+
+Under located list of biomes registry names. Color will tell what it is: red - blacklist, dark green - whitelist. If plant growth disabled globally you will see "disabled global".
+
 If some plant has selected main subtype, you will see notification and settings only for main subtype.
+
 To remove setting for some plant you need to "select" it and type "/pb clear-latest". To remove all settings use "/pb clear-all".
 
 Other Functions
