@@ -98,7 +98,7 @@ Check settings
 -----
 All current settings can be dispalayed with "/pb settings". 
 
-First line will tell you is that settings will affect plants or not.You can check it with "/pb status". You can disable settings with "/pb disable" and enable it with "/pb enable". Settings status saved other game sessions. May be it will be helpfull for debug.
+First line will tell you is that settings will affect plants or not. You can check it with "/pb status". You can disable settings with "/pb disable" and enable it with "/pb enable". Settings status saved other game sessions. May be it will be helpfull for debug.
 
 After you will see plant registry name and metadata (subtype) and sometimes its localized name. Usually subtypes hasn't localized names and it will be dispalyed as "Undefined". 
 
