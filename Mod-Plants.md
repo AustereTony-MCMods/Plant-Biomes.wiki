@@ -4,6 +4,6 @@ There some information about implemented support for special plant types.
 
 IndustrialCraft 2 Crops
 -----
-Different plants handled via Tile Entity, so crop block has no subtypes and settings can be applied only for different plants (determined by name), any other properties will be ignored.
+Different crops (plants) handled via Tile Entity, so crop block has no subtypes and settings can be applied only for different plants (determined by name), any other properties will be ignored.
 
 If crops placed in biome which not allowed by settings, bonemeal usage will reveal it with gray particles over it.
