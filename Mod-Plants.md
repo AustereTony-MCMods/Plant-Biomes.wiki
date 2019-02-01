@@ -11,6 +11,7 @@ Bonemeal can be used to check valid biome, gray particles will appear if biome i
 Forestry Plants
 -----
 **Saplings**
+-
 Saplings in Forestry handled via Tile Entity and settings can be applied only for different saplings (determined by name), any other properties will be ignored.
 
 Bonemeal can be used to check valid biome, gray particles will appear if biome is not allowed (also standard green particless will appear, but sapling will not grow).
