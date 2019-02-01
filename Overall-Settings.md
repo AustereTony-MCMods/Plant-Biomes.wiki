@@ -69,7 +69,7 @@ If you want to allow growth only in specified biomes, you can create biomes whit
 
 **How to remove biome from whitelist:**
 1. Enable configuration mode with "/pb enable-conf".
-2. Place plant in whitelist biome and "select" it.
+2. Place plant in whitelisted biome and "select" it.
 3. Type "/pb rem-valid". Biome will be removed from whitelist.
 4. Type "/pb save". If autosave in base config enabled, you can pass this step.
 5. Use "/pb disable-conf" to disable configuration mode.
@@ -78,7 +78,7 @@ Fast whitelist reset available with "/pb clear-valid".
 
 Make settings affect all plant subtypes (stages)
 -----
-For some plants it may be usefull to apply settings for each subtype (crops, vines, etc.) withoutcustomizing each of them. This can be achived by setting the main subtype for plant, all other plant subtypes will use main subtype settings.
+For some plants it may be usefull to apply settings for each subtype (crops, vines, etc.) without customizing each of them. This can be achived by setting the main subtype for plant, all other plant subtypes will use main subtype settings.
 
 **How to set main subtype:**
 1. Enable configuration mode with "/pb enable-conf".
