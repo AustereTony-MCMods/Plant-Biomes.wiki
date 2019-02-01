@@ -4,6 +4,15 @@ There some information about implemented support for special plant types.
 
 IndustrialCraft 2 Crops
 -----
-Different crops (plants) handled via Tile Entity, so crop block has no subtypes and settings can be applied only for different plants (determined by name), any other properties will be ignored.
+Different crops (plants) handled via Tile Entity and settings can be applied only for different plants (determined by name), any other properties will be ignored.
 
-If crops placed in biome which not allowed by settings, bonemeal usage will reveal it with gray particles over it.
+Bonemeal can be used to check valid biome, gray particles will appear if biome is not allowed.
+
+Forestry Plants
+-----
+**Saplings**
+Saplings in Forestry handled via Tile Entity and settings can be applied only for different saplings (determined by name), any other properties will be ignored.
+
+Bonemeal can be used to check valid biome, gray particles will appear if biome is not allowed (also standard green particless will appear, but sapling will not grow).
+
+_Support for fruits will be added soon._
