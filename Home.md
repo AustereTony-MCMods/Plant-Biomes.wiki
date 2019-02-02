@@ -7,6 +7,12 @@ chat configuration commands. This is for both server and client.
 
 _Supported MC versions: 1.12.2._
 
+Navigation
+-----
+[**Overall Settings**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/User-Guide)
+
+[**Mod Plants**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Mod-Plants)
+
 Features
 -----
 * Create biomes blacklists for any plant subtype. Plants will not grow in these biomes.
