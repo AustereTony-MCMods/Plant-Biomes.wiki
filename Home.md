@@ -9,7 +9,7 @@ _Supported MC versions: 1.12.2._
 
 Navigation
 -----
-[**Overall Settings**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/User-Guide)
+[**Overall Settings**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Overall-Settings)
 
 [**Mod Plants**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Mod-Plants)
 
