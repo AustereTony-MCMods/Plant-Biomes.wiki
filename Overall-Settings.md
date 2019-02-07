@@ -6,6 +6,8 @@ File "plants_settings.json" will be empty until any settings maded.
 Mod base behavior is configured via "config.json". Available settings:
 * "external_config" - mod has internal configuration file within its jar at "assets/plantbiomes/", so you can use it instead external one. Set this value to "false" within external config and external one will be ignored. Also you will need transfer all settings from external "plants_settings.json" to empty internal one.
 * "autosave" - if "true" any changes with "/pb" command will be saved automaticaly.
+* "settings_overlay" - if "true" settings overlay will be available. Activate it with "/pb enable-overlay" and deactivate with "/pb disable-overlay".
+* "tiles_overlay" - if "true" settings overlay will also highlight plants which handled via tile entities (agricraft and ic2 crops, forestry saplings, etc.). It is a bit expensive to gather all data from tiles, so it may affect performance if there are many such plants.
 * "update_checker" - if "true" operators will recieve notification about new version on server log in (or entering singleplayer world).
 
 Plants Configuration
@@ -13,6 +15,8 @@ Plants Configuration
 To configure plants you need start game and go to singleplayer/server. All configuration performs with chat commands.
 Type "/pb help" to see available commands with a little description. First of all you need enable configuration mode with "/pb enable-conf". Any changes can be applied only in configuration mode.
 To disable it type "/pb disable-conf".
+
+There are useful overlay for settings. Customized plants will be highlighted with appropriate color. Enable overlay with "/pb enable-overlay", disable it with "/pbdisable-overlay".
 
 Configuration process is very simple. You place plant in some biome and then interact with it to get neccessary information. After you just type some commands and settings will be applied to that plant.
 
