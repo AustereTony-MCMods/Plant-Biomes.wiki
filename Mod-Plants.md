@@ -2,6 +2,12 @@ Most of the mod plants can't be handled with Plant Biomes, because of custom imp
 
 There some information about implemented support for special plant types.
 
+AgriCraft Crops
+-----
+Different crops (plants) handled via Tile Entity and settings can be applied only for different plants (determined by name), any other properties will be ignored.
+
+Bonemeal can be used to check valid biome, gray particles will appear if biome is not allowed (also standard green particless will appear, but sapling will not grow).
+
 IndustrialCraft 2 Crops
 -----
 Different crops (plants) handled via Tile Entity and settings can be applied only for different plants (determined by name), any other properties will be ignored.
