@@ -23,4 +23,5 @@ Saplings in Forestry handled via Tile Entity and settings can be applied only fo
 Bonemeal can be used to check valid biome, gray particles will appear if biome is not allowed (also standard green particless will appear, but sapling will not grow).
 
 **Fruits**
+
 _Support for fruits will be added soon._
