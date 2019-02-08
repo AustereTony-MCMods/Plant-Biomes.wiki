@@ -6,7 +6,7 @@ AgriCraft Crops
 -----
 Different crops (plants) handled via Tile Entity and settings can be applied only for different plants (determined by name), any other properties will be ignored.
 
-Bonemeal can be used to check valid biome, gray particles will appear if biome is not allowed (also standard green particless will appear, but sapling will not grow).
+Bonemeal can be applied to crops, but will not affect growth.
 
 IndustrialCraft 2 Crops
 -----
@@ -22,4 +22,5 @@ Saplings in Forestry handled via Tile Entity and settings can be applied only fo
 
 Bonemeal can be used to check valid biome, gray particles will appear if biome is not allowed (also standard green particless will appear, but sapling will not grow).
 
+**Fruits**
 _Support for fruits will be added soon._
