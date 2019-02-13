@@ -11,7 +11,9 @@ Navigation
 -----
 [**Overall Settings**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Overall-Settings)
 
-[**Mod Plants**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Mod-Plants)
+[**Special Plants**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Mod-Plants)
+
+[**Disabling Transformers**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Disabling-Transformers)
 
 Features
 -----
@@ -28,7 +30,7 @@ Technical information
 -----
 This mod based on coremod and will apply bytecode transformations (using ASM lib) to some vanilla classes and
 supported mods classes. It will not cause any damage to worlds and world data or change behavior not provided by
-mod features. 
+mod features. If for some reason you need to disable transformers, you can find guide [here](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Disabling-Transformers).
 
 All logic running only at server side. All settings saved and used on server side. Configuration and 
 settings files will be created on first world load in game configs directory only for server or if 
