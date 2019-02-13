@@ -1,14 +1,18 @@
 Mod Configuration
 -----
 After first world load will be created configuration files "config.json" and "plants_settings.json" at "game/config/plantbiomes/" folder.
-File "plants_settings.json" will be empty until any settings maded.
+File "plants_settings.json" will be empty until any settings applied.
 
 Mod base behavior is configured via "config.json". Available settings:
 * "external_config" - mod has internal configuration file within its jar at "assets/plantbiomes/", so you can use it instead external one. Set this value to "false" within external config and external one will be ignored. Also you will need transfer all settings from external "plants_settings.json" to empty internal one.
-* "autosave" - if "true" any changes with "/pb" command will be saved automaticaly.
+* "custom_update_checker" - if "true", advanced custom update checker is enabled. It will show detailed available version (version, type (alpha, beta, etc.) and revision.
+* "transformers_file" - if "true" "transformers.json" file will be generated and used to manage class transformers. Used to disable transformations in case of incompatibility.
+* "settings_tooltips" - if "true" bound items tooltips will show plant settings. Set it to "false" if you are not use this feature - it will prevent useless settings sync with every client.
+* "enable_autosave" - if "true" any changes with "/pb" command will be saved automaticaly.
 * "settings_overlay" - if "true" settings overlay will be available. Activate it with "/pb enable-overlay" and deactivate with "/pb disable-overlay".
 * "tiles_overlay" - if "true" settings overlay will also highlight plants which handled via tile entities (agricraft and ic2 crops, forestry saplings, etc.). It is a bit expensive to gather all data from tiles, so it may affect performance if there are many such plants.
-* "update_checker" - if "true" operators will recieve notification about new version on server log in (or entering singleplayer world).
+* "smoke_over_time" - if "true" smoke particles will spawn sometimes over plants in disabled biomes
+* "smoke_on_bonemeal" - if "true" smoke particles will spawn when you use bonemeal on plants in disabled biomes.
 
 Plants Configuration
 -----
@@ -98,6 +102,28 @@ For some plants it may be usefull to apply settings for each subtype (crops, vin
 4. Type "/pb save". If autosave in base config enabled, you can pass this step.
 5. Use "/pb disable-conf" to disable configuration mode.
 
+_Important! If main subtype set, any setting for any other plant subtype will be applied only to main subtype._
+
+Bind Item
+-----
+
+You can bind any item to plant settings and this item tooltip will show plant settings (valid biomes, disabled biomes and other info).
+
+**How to bind item:**
+1. Enable configuration mode with "/pb enable-conf".
+2. Select plant subtype.
+3. Take item in main hand.
+4. Type "/pb bind-item". Item tooltip should display this plant settings now.
+5. Type "/pb save". If autosave in base config enabled, you can pass this step.
+6. Use "/pb disable-conf" to disable configuration mode and stop chat log.
+
+**How to unbind item:**
+1. Enable configuration mode with "/pb enable-conf".
+2. Select plant subtype.
+3. Type "/pb unbind-item". 
+4. Type "/pb save". If autosave in base config enabled, you can pass this step.
+5. Use "/pb disable-conf" to disable configuration mode.
+
 Check settings
 -----
 All current settings can be dispalayed with "/pb settings". 
@@ -114,4 +140,8 @@ To remove setting for some plant you need to "select" it and type "/pb clear-lat
 
 Other Functions
 -----
+You can allow plant over time growth with "/pb allow-got" and disable it with "/pb deny-got". Plant will grow over time, but still will not grow with bonemeal.
+
+You can allow plant growth with bonemeal with "/pb allow-gwb" and disable it with "/pb deny-gwb". Plant will grow with bonemeal, but will not grow on its own.
+
 You can create settings backup with "/pb backup". New "plants_settings.json" with datastamp will  be created in mod config folder.
