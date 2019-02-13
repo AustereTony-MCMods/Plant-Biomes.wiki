@@ -18,6 +18,7 @@ Features
 * Create biomes blacklists for any plant subtype. Plants will not grow in these biomes.
 * Create biomes whitelists for any plant subtype. Plants will only grow in these biomes.
 * Disable growth globally for all biomes.
+* Bind items to settings. Item tooltip will display biomes settings.
 
 Settings can be applied for crops, saplings, grass spreading, vines and cocoa beans. 
 Also it affects flowers and tall grass growth with bonemeal. Bonemeal usage can be used 
@@ -27,13 +28,12 @@ Technical information
 -----
 This mod based on coremod and will apply bytecode transformations (using ASM lib) to some vanilla classes and
 supported mods classes. It will not cause any damage to worlds and world data or change behavior not provided by
-mod features.
+mod features. 
 
 All logic running only at server side. All settings saved and used on server side. Configuration and 
 settings files will be created on first world load in game configs directory only for server or if 
-singleplayer world was loaded. At client mod will only modify RenderGlobal.class to provide different
-bonemeal particles spawn for plants in denied biomes. Mod data saved in standalone files.
+singleplayer world was loaded. Mod data saved in standalone files in configs directory.
 
 Update messages will appear only on entering singleplayer world or server if player is operator.
 
-Mod also supports configuration and settings loading from mod jar file. Look for guide at **User Guide**. 
+Mod also supports configuration and settings loading from mod jar file. Look for guide at overall settings page. 
