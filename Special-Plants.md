@@ -1,6 +1,6 @@
 Most of the mod plants can't be easily handled with Plant Biomes, because of custom implementation. List of supported mods can be found [here](https://github.com/AustereTony-MCMods/Plant-Biomes/blob/info/supported.txt). If you want any mod plant support, open an issue and leave your suggestions.
 
-This plants uses Tile Entity to handle growth logic:
+These plants uses Tile Entity to handle growth logic:
 * AgriCraft Crops
 * Forestry Saplings
 * Forestry Fruits
