@@ -1,9 +1,6 @@
 ![](https://github.com/AustereTony-MCMods/Plant-Biomes/blob/info/images/logo.png)
 -----
-This mod allows to create biomes blacklists and whitelists for every plant (and for any of its subtype).
-
-Such settings can be applied individually for every plant. Due to settings plants will grow in such biomes or will not. Create your world flora rules with simple 
-chat configuration commands. This is for both server and client.
+This mod allows to create biomes blacklists and whitelists for every plant. This mod only applies biome check and will not affect anything else. Create your server or single player world flora rules with simple chat configuration commands. _This is for both server and client._
 
 _Supported MC versions: 1.12.2._
 
@@ -20,11 +17,23 @@ Features
 * Create biomes blacklists for any plant subtype. Plants will not grow in these biomes.
 * Create biomes whitelists for any plant subtype. Plants will only grow in these biomes.
 * Disable growth globally for all biomes.
-* Bind items to settings. Item tooltip will display biomes settings.
+* Bind items to settings. Item tooltip will display biomes settings. Probably useful method to inform players about valid biomes to grow plants.
 
-Settings can be applied for crops, saplings, grass spreading, vines and cocoa beans. 
-Also it affects flowers and tall grass growth with bonemeal. Bonemeal usage can be used 
-to reveal denied biome, gray particles will appear over plant.
+Settings can be applied for:
+
+* saplings
+* crops
+* nether wart
+* mushrooms (affects spreading and growth with bonemeal)
+* reed
+* cactus
+* cocoa beans
+* vines (affects spreading)
+* grass block (affects spreading)
+* mycelium (affects spreading)
+* flowers and tall grass (affects spawn with bonemeal)
+
+Also mod supports many modded plants.
 
 Technical information
 -----
