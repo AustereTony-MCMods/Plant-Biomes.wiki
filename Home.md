@@ -8,7 +8,7 @@ Navigation
 -----
 [**Overall Settings**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Overall-Settings)
 
-[**Special Plants**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Mod-Plants)
+[**Special Plants**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Special-Plants)
 
 [**Disabling Transformers**](https://github.com/AustereTony-MCMods/Plant-Biomes/wiki/Disabling-Transformers)
 
